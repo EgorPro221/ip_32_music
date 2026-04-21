@@ -1,0 +1,5 @@
+env/
+env_new/env_new\Scripts\activate
+__pycashe__/
+db.sqlite3
+*.pyc"db.sqlite3" 
